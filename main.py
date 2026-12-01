@@ -8,11 +8,7 @@ randomness: the same joke comes out on every run.
 import os
 from pathlib import Path
 
-JOKE = (
-    "git blame says the bug is mine. "
-    "git log says I wrote it at 2 AM. "
-    "git push says I did it again anyway."
-)
+JOKE = "git blame says the bug is mine. git log says I wrote it at 2 AM. git push says I did it again anyway."
 
 
 def joke_is_valid(text: str) -> bool:
